@@ -3,6 +3,7 @@
 # 🌿 The Detox Club
 ### Full-Stack Wellness Cafe Website + Owner Dashboard
 
+
 [![Live Site](https://img.shields.io/badge/🌐_Live_Site-the--detoxclub.netlify.app-4ade80?style=for-the-badge)](https://the-detoxclub.netlify.app/)
 [![Built with Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
@@ -21,6 +22,7 @@
 | Menu, events & reservations | Admin panel to manage everything |
 
 ---
+
 
 ## ✨ Features
 
@@ -50,7 +52,9 @@
 
 ---
 
+
 ## 🏗️ Project Structure
+
 
 ```
 the-detoxclub/
